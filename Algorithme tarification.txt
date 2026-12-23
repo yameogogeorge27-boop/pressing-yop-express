@@ -1,0 +1,20 @@
+Algorithme tarification 
+	variable tenue 
+	Début 
+		ecrire ("Bonjour que souhaitez-vous déposer aujourdh'ui ?")
+		lire tenue 
+		si tenue ="Chemise" alors 
+		ecrire (" ça vous coutera 500fr")
+		sinonsi  tenue ="Pantalon" alors 
+		ecrire (" ça vous coutera 700fr")
+		sinonsi  tenue ="Robe" alors 
+		ecrire (" ça vous coutera 1500fr")
+		sinonsi  tenue ="Costume" alors 
+		ecrire (" ça vous coutera 2500fr")
+		sinonsi  tenue ="Boubou" alors 
+		ecrire (" ça vous coutera 2000fr")
+		sinon  tenue ="Couette" alors 
+		ecrire (" ça vous coutera 3000fr")
+		Fin si 
+	Fin 
+
