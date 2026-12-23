@@ -207,6 +207,9 @@ footer p{
     justify-content: space-around;
     align-items: center;
 }
+.fa-whatsapp{
+    color: green;
+}
 @media screen and (max-width:768px){
     h1{
     text-align: center;
@@ -496,4 +499,5 @@ header,footer{
 #ca{
     width: 80%;
 }
+
 }
